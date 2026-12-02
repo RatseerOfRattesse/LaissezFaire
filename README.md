@@ -1,9 +1,7 @@
 # Laissez Faire
 
-## Setup
+Laissez Faire aims to make villagers once more useful with overhauled trades and employment mechanics.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Installation
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+This mod is built for Fabric 1.21.1. Install like any other MC mod, and also install Fabric API.
