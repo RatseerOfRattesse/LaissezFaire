@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "laissezfaire",
+	"version": "${version}",
+	"name": "Laissez Faire",
+	"description": "A Minecraft serverside mod that aims to overhaul resource collection and various other balance issues. Utilizes villagers further to help builders collect the immense block counts for their builds, allowing players to pay villagers to work at mines or farms so that almost any block can be automated if you wish.",
+	"authors": [
+		"RatseerOfRattesse"
+	],
+	"contact": {
+		"homepage": "https://https://ratseerofrattesse.github.io/extras/laissezfaire.html/",
+		"sources": "https://github.com/RatseerOfRattesse/LaissezFaire"
+	},
+	"license": "MIT",
+	"icon": "assets/laissezfaire/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ratseer.LaissezFaire"
+		],
+		"client": [
+			"net.ratseer.client.LaissezFaireClient"
+		],
+		"fabric-datagen": [
+			"net.ratseer.client.LaissezFaireDataGenerator"
+		]
+	},
+	"mixins": [
+		"laissezfaire.mixins.json",
+		{
+			"config": "laissezfaire.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
